@@ -1,0 +1,260 @@
+{
+  "checkedAt": "2026-12-17T04:21:05.358Z",
+  "node": "v24.13.0",
+  "openssl": "3.5.4",
+  "results": [
+    {
+      "target": "google.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "youtube.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "cloudflare.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "ecdsa-with-SHA256",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "github.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "group": "X25519",
+      "pq": false,
+      "certSignature": "ecdsa-with-SHA256",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "microsoft.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha384WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "apple.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "ecdsa-with-SHA256",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "amazon.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519",
+      "pq": false,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "facebook.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_CHACHA20_POLY1305_SHA256",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "wikipedia.org",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "ecdsa-with-SHA384",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "openai.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "ecdsa-with-SHA256",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "netflix.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519",
+      "pq": false,
+      "certSignature": "ecdsa-with-SHA384",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "gov.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_CHACHA20_POLY1305_SHA256",
+      "group": "secp256r1",
+      "pq": false,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "bcb.gov.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "caixa.gov.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "secp256r1",
+      "pq": false,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "bb.com.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "itau.com.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "ecdsa-with-SHA384",
+      "certKey": "EC P-256",
+      "certTrusted": true
+    },
+    {
+      "target": "bradesco.com.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "nubank.com.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "mercadolivre.com.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "magazineluiza.com.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "ifood.com.br",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_128_GCM_SHA256",
+      "group": "X25519MLKEM768",
+      "pq": true,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "globo.com",
+      "ok": true,
+      "protocol": "TLSv1.3",
+      "cipher": "TLS_AES_256_GCM_SHA384",
+      "group": "X25519",
+      "pq": false,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    },
+    {
+      "target": "uol.com.br",
+      "ok": true,
+      "protocol": "TLSv1.2",
+      "cipher": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+      "group": "secp256r1",
+      "pq": false,
+      "certSignature": "sha256WithRSAEncryption",
+      "certKey": "RSA 2048",
+      "certTrusted": true
+    }
+  ]
+}

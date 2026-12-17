@@ -1,0 +1,27 @@
+# Global
+google.com
+youtube.com
+cloudflare.com
+github.com
+microsoft.com
+apple.com
+amazon.com
+facebook.com
+wikipedia.org
+openai.com
+netflix.com
+# Brazil — government
+gov.br
+bcb.gov.br
+caixa.gov.br
+# Brazil — banks and fintechs
+bb.com.br
+itau.com.br
+bradesco.com.br
+nubank.com.br
+# Brazil — commerce and media
+mercadolivre.com.br
+magazineluiza.com.br
+ifood.com.br
+globo.com
+uol.com.br
